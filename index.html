@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Monthsary, Love!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      overflow-x: hidden;
+      position: relative;
+    }
+    .container {
+      max-width: 800px;
+      margin: 100px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 25px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      border: 4px solid #ff7eb9;
+    }
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3.5em;
+      color: #d72638;
+      margin-bottom: 25px;
+      text-shadow: 1px 1px 2px #ffc0cb;
+    }
+    p {
+      font-size: 1.3em;
+      line-height: 1.8;
+      color: #444;
+      margin-bottom: 20px;
+    }
+    .gallery {
+      margin-top: 40px;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .gallery img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    .flower {
+      position: absolute;
+      top: -50px;
+      animation: fall 10s linear infinite;
+      pointer-events: none;
+      opacity: 0.7;
+    }
+    .hearts {
+      position: absolute;
+      animation: float 6s infinite ease-in-out;
+      color: #ff69b4;
+      font-size: 20px;
+    }
+    @keyframes fall {
+      0% {transform: translateY(-50px) rotate(0deg);}
+      100% {transform: translateY(110vh) rotate(360deg);}
+    }
+    @keyframes float {
+      0% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-20px) scale(1.2); }
+      100% { transform: translateY(0) scale(1); }
+    }
+    .footer {
+      margin-top: 50px;
+      font-size: 1em;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Happy Monthsary, Love ❤️</h1>
+    <p>
+      Thank you for being the light of my life. Through every good or bad moments you always stood by me.
+      Your support, love, and care mean the world to me.
+      I can't wait for the days, months, and years ahead, building memories and growing together.
+      I love you more than words can say.
+    </p>
+    <div class="gallery">
+      <img src="pic1.jpg" alt="Moment 1" />
+      <img src="pic2.jpg" alt="Moment 2" />
+      <img src="pic3.jpg" alt="Moment 3" />
+    </div>
+    <div class="footer">With all my love, always and forever💖</div>
+  </div>
+  <script>
+    const flowerEmoji = ['🌸', '🌺', '🌷'];
+    for (let i = 0; i < 30; i++) {
+      let flower = document.createElement("div");
+      flower.classList.add("flower");
+      flower.style.left = Math.random() * 100 + "vw";
+      flower.style.fontSize = (Math.random() * 24 + 16) + "px";
+      flower.style.animationDuration = (Math.random() * 5 + 5) + "s";
+      flower.innerText = flowerEmoji[Math.floor(Math.random() * flowerEmoji.length)];
+      document.body.appendChild(flower);
+    }
+
+    // Floating hearts
+    for (let i = 0; i < 20; i++) {
+      let heart = document.createElement("div");
+      heart.classList.add("hearts");
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.top = Math.random() * 100 + "vh";
+      heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+      heart.style.animationDuration = (Math.random() * 5 + 5) + "s";
+      heart.innerText = '💖';
+      document.body.appendChild(heart);
+    }
+  </script>
+</body>
+</html>
